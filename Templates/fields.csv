@@ -1,0 +1,25 @@
+Field       , Description
+ATT         , Attempt
+DIS         , Distance
+FBLE        , Fumble
+FG          , Field Goal
+KO          , Kick Off
+LG          , Long
+MD          , Made
+NET         , Net Amount
+PA          , Pass
+PA          , Pass Attempt
+PAT         , Point After Attempt
+PC          ,
+PC          , Pass Complete
+PEN         , Penalty
+PI          , Pass Intercepted
+PLAYS       ,
+PT          , Punt
+RU          , Rush
+SFTY        , Safety
+TD          , Touchdown
+X2          , 2pt Attempt
+YDS         , Yards
+YG          , Yards Gained
+YL          , Yards Lost

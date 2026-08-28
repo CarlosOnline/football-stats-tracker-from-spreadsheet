@@ -1,0 +1,15 @@
+{
+  "sourceWorkbook": "2025_Spreadsheets\\LW Football_Stat Form_09-12-2025_LW at Jackson.xlsx",
+  "metadata": {
+    "date": "",
+    "opponent": ""
+  },
+  "sheets": [
+    "Game Log_Master",
+    "Conf Sum_Team Form",
+    "Conf Sum_Individual",
+    "Conf Sum_Tackles"
+  ],
+  "playCount": 141,
+  "playerCount": 75
+}

@@ -1,0 +1,15 @@
+{
+  "sourceWorkbook": "Template/LW Football_Stat Form_2025-10-10_LW at Highline.xlsx",
+  "metadata": {
+    "date": "2010-10-10T07:00:00.000Z",
+    "opponent": "Highline"
+  },
+  "sheets": [
+    "Game Log_Master",
+    "Conf Sum_Team Form",
+    "Conf Sum_Individual",
+    "Conf Sum_Tackles"
+  ],
+  "playCount": 200,
+  "playerCount": 76
+}

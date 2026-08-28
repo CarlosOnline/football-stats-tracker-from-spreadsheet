@@ -1,0 +1,15 @@
+{
+  "sourceWorkbook": "2025_Spreadsheets\\LW Football_Stat Form_09-19-2025_Redmond at LW.xlsx",
+  "metadata": {
+    "date": "",
+    "opponent": ""
+  },
+  "sheets": [
+    "Game Log_Master",
+    "Conf Sum_Team Form",
+    "Conf Sum_Individual",
+    "Conf Sum_Tackles"
+  ],
+  "playCount": 152,
+  "playerCount": 75
+}

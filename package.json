@@ -1,0 +1,25 @@
+{
+  "name": "footballtrackernew",
+  "version": "1.0.0",
+  "description": "- Individual form - Football Individual Form.xls\r - Tackles form - Football Tackles Form.xls\r - Team form - Football Team Form.xls",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run tests",
+    "test:watch": "vitest",
+    "parse:example": "tsx src/cli.ts \"Template/LW Football_Stat Form_2025-10-10_LW at Highline.xlsx\"",
+    "extract:example": "tsx src/cli.ts \"Template/LW Football_Stat Form_2025-10-10_LW at Highline.xlsx\" --output tests/artifacts",
+    "extract:2025": "tsx src/cli-extract-directory.ts 2025_Spreadsheets tests/artifacts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.11",
+    "xlsx": "^0.18.5"
+  }
+}

@@ -1,0 +1,377 @@
+[
+  {
+    "jersey": "1",
+    "name": "Oliver Chan",
+    "grade": "SR"
+  },
+  {
+    "jersey": "2",
+    "name": "Brady Carlson",
+    "grade": "SR"
+  },
+  {
+    "jersey": "3",
+    "name": "Micah Thomas",
+    "grade": "SR"
+  },
+  {
+    "jersey": "4",
+    "name": "Ronin Holmes",
+    "grade": "SR"
+  },
+  {
+    "jersey": "5",
+    "name": "Gracen Huizi",
+    "grade": "SR"
+  },
+  {
+    "jersey": "6",
+    "name": "Adrian Ceniceros",
+    "grade": "SR"
+  },
+  {
+    "jersey": "7",
+    "name": "Kaden Kivett",
+    "grade": "SR"
+  },
+  {
+    "jersey": "8",
+    "name": "Ben Reese",
+    "grade": "SR"
+  },
+  {
+    "jersey": "9",
+    "name": "Rowen Richins",
+    "grade": "SR"
+  },
+  {
+    "jersey": "10",
+    "name": "Ami O'Connor",
+    "grade": "JR"
+  },
+  {
+    "jersey": "11",
+    "name": "Malachi Toungate",
+    "grade": "SR"
+  },
+  {
+    "jersey": "13",
+    "name": "Connor Hui",
+    "grade": "SR"
+  },
+  {
+    "jersey": "14",
+    "name": "Srivatsav Neelakantam",
+    "grade": "JR"
+  },
+  {
+    "jersey": "15",
+    "name": "Brady Smith",
+    "grade": "SO"
+  },
+  {
+    "jersey": "16",
+    "name": "Kai Porter",
+    "grade": "SR"
+  },
+  {
+    "jersey": "17",
+    "name": "Dante Walker",
+    "grade": "JR"
+  },
+  {
+    "jersey": "18",
+    "name": "Chase Brummitt",
+    "grade": "JR"
+  },
+  {
+    "jersey": "19",
+    "name": "Oliver Lee",
+    "grade": "SO"
+  },
+  {
+    "jersey": "20",
+    "name": "Zacho Dickinson",
+    "grade": "JR"
+  },
+  {
+    "jersey": "21",
+    "name": "Cole Yeung",
+    "grade": "JR"
+  },
+  {
+    "jersey": "22",
+    "name": "Gal Hillel",
+    "grade": "SR"
+  },
+  {
+    "jersey": "24",
+    "name": "Alijah Faausu",
+    "grade": "SO"
+  },
+  {
+    "jersey": "26",
+    "name": "Owen Price",
+    "grade": "SO"
+  },
+  {
+    "jersey": "27",
+    "name": "Jermih Watkins",
+    "grade": "SO"
+  },
+  {
+    "jersey": "28",
+    "name": "Beckett Shumaker",
+    "grade": "SO"
+  },
+  {
+    "jersey": "29",
+    "name": "Nick Sabatini",
+    "grade": "JR"
+  },
+  {
+    "jersey": "32",
+    "name": "Michael Carper",
+    "grade": "SO"
+  },
+  {
+    "jersey": "33",
+    "name": "Tyler Remmington",
+    "grade": "SO"
+  },
+  {
+    "jersey": "35",
+    "name": "Kaden Rayner",
+    "grade": "SO"
+  },
+  {
+    "jersey": "36",
+    "name": "Leo Webb",
+    "grade": "SO"
+  },
+  {
+    "jersey": "37",
+    "name": "Austin Zahnle",
+    "grade": "SO"
+  },
+  {
+    "jersey": "39",
+    "name": "Tommy Jensen",
+    "grade": "SO"
+  },
+  {
+    "jersey": "41",
+    "name": "Jermarcus Jackson",
+    "grade": "SR"
+  },
+  {
+    "jersey": "42",
+    "name": "Evaan Ahlammat",
+    "grade": "SO"
+  },
+  {
+    "jersey": "43",
+    "name": "Jaxson Meuller",
+    "grade": "SO"
+  },
+  {
+    "jersey": "44",
+    "name": "Karson Lin",
+    "grade": "SO"
+  },
+  {
+    "jersey": "46",
+    "name": "Sam Friend",
+    "grade": "JR"
+  },
+  {
+    "jersey": "47",
+    "name": "Srika Sriperumbudur",
+    "grade": "SO"
+  },
+  {
+    "jersey": "48",
+    "name": "Blayke Duryee",
+    "grade": "SR"
+  },
+  {
+    "jersey": "50",
+    "name": "Roman Vasser",
+    "grade": "SR"
+  },
+  {
+    "jersey": "51",
+    "name": "Mihailo Jakovljevic",
+    "grade": "SO"
+  },
+  {
+    "jersey": "52",
+    "name": "Alex Ball",
+    "grade": "JR"
+  },
+  {
+    "jersey": "53",
+    "name": "Karthik Putrevu",
+    "grade": "SO"
+  },
+  {
+    "jersey": "54",
+    "name": "Noah Ewing",
+    "grade": "JR"
+  },
+  {
+    "jersey": "55",
+    "name": "Gus Jones",
+    "grade": "SR"
+  },
+  {
+    "jersey": "56",
+    "name": "Sullivan Christensen",
+    "grade": "JR"
+  },
+  {
+    "jersey": "57",
+    "name": "David Martinez",
+    "grade": "SO"
+  },
+  {
+    "jersey": "58",
+    "name": "Sanitago Iturriaga",
+    "grade": "JR"
+  },
+  {
+    "jersey": "59",
+    "name": "Shucran Suubi",
+    "grade": "SR"
+  },
+  {
+    "jersey": "60",
+    "name": "Matthew Eisenhardt",
+    "grade": "SR"
+  },
+  {
+    "jersey": "62",
+    "name": "Caleb Eisland",
+    "grade": "SO"
+  },
+  {
+    "jersey": "63",
+    "name": "Michael Zimmardi",
+    "grade": "SO"
+  },
+  {
+    "jersey": "65",
+    "name": "Jackson Henderson",
+    "grade": "SO"
+  },
+  {
+    "jersey": "66",
+    "name": "Nikai Senethavilay",
+    "grade": "SO"
+  },
+  {
+    "jersey": "68",
+    "name": "Taiyo Furutani",
+    "grade": "SO"
+  },
+  {
+    "jersey": "70",
+    "name": "Tyler Garris",
+    "grade": "JR"
+  },
+  {
+    "jersey": "72",
+    "name": "Nash Moreland",
+    "grade": "SO"
+  },
+  {
+    "jersey": "73",
+    "name": "James Rose",
+    "grade": "SR"
+  },
+  {
+    "jersey": "75",
+    "name": "Liam Peterson",
+    "grade": "SR"
+  },
+  {
+    "jersey": "77",
+    "name": "Jack Hill",
+    "grade": "JR"
+  },
+  {
+    "jersey": "78",
+    "name": "Lucas Paixoi",
+    "grade": "SR"
+  },
+  {
+    "jersey": "79",
+    "name": "Armen Semerjiants",
+    "grade": "SO"
+  },
+  {
+    "jersey": "80",
+    "name": "Carter Peterson",
+    "grade": "SO"
+  },
+  {
+    "jersey": "81",
+    "name": "Brenden Woodall",
+    "grade": "JR"
+  },
+  {
+    "jersey": "82",
+    "name": "Evam Davidson",
+    "grade": "SO"
+  },
+  {
+    "jersey": "83",
+    "name": "Patrick Carper",
+    "grade": "SO"
+  },
+  {
+    "jersey": "84",
+    "name": "Ishan Patil",
+    "grade": "SO"
+  },
+  {
+    "jersey": "85",
+    "name": "Jaxon Sheffield",
+    "grade": "JR"
+  },
+  {
+    "jersey": "87",
+    "name": "Kellen Wilk",
+    "grade": "SR"
+  },
+  {
+    "jersey": "88",
+    "name": "Dominic Uvalle",
+    "grade": "JR"
+  },
+  {
+    "jersey": "89",
+    "name": "Jude Anthony",
+    "grade": "SO"
+  },
+  {
+    "jersey": "90",
+    "name": "Alex Waldie",
+    "grade": "SO"
+  },
+  {
+    "jersey": "92",
+    "name": "Brayden Greenberg",
+    "grade": "SO"
+  },
+  {
+    "jersey": "94",
+    "name": "Gabriel Juarez Nunes",
+    "grade": "SO"
+  },
+  {
+    "jersey": "95",
+    "name": "Ryan Rahder",
+    "grade": "JR"
+  }
+]

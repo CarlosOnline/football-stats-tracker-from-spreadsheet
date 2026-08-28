@@ -1,0 +1,15 @@
+{
+  "sourceWorkbook": "2025_Spreadsheets\\LW Football_Stat Form_2025-10-17_LW at Issaquah.xlsx",
+  "metadata": {
+    "date": "2025-10-17T07:00:00.000Z",
+    "opponent": "Issaquah"
+  },
+  "sheets": [
+    "Game Log_Master",
+    "Conf Sum_Team Form",
+    "Conf Sum_Individual",
+    "Conf Sum_Tackles"
+  ],
+  "playCount": 201,
+  "playerCount": 75
+}

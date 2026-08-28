@@ -1,0 +1,15 @@
+{
+  "sourceWorkbook": "2025_Spreadsheets\\LW Football_Stat Form_2025-10-03_LW at Liberty.xlsx",
+  "metadata": {
+    "date": "2025-10-03T07:00:00.000Z",
+    "opponent": "Liberty"
+  },
+  "sheets": [
+    "Game Log_Master",
+    "Conf Sum_Team Form",
+    "Conf Sum_Individual",
+    "Conf Sum_Tackles"
+  ],
+  "playCount": 200,
+  "playerCount": 76
+}
